@@ -12,7 +12,7 @@ import java.util.Random;
 
 public class Benchmark {
     static final int M = 50_000, DAYS = 100, RUNS = 5, SAMPLES = 200;
-    static final double LINEAR_BUDGET_MS = 3000;
+    static final double LINEAR_BUDGET_MS = 1000;
 
     /** Random parcels whose answer lands close to the target capacity. */
     static int[] generate(long target) {
